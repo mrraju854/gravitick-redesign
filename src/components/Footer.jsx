@@ -13,8 +13,6 @@ const Footer = () => {
 
         <div className="grid md:grid-cols-3 gap-12">
 
-          {/* Logo */}
-
           <div>
 
             <h2 className="text-3xl font-bold text-white">
@@ -28,8 +26,6 @@ const Footer = () => {
             </p>
 
           </div>
-
-          {/* Quick Links */}
 
           <div>
 
@@ -97,8 +93,6 @@ const Footer = () => {
 
           </div>
 
-          {/* Social */}
-
           <div>
 
             <h3 className="text-white text-xl font-semibold">
@@ -145,8 +139,6 @@ const Footer = () => {
 
         </div>
 
-        {/* Bottom */}
-
         <div className="mt-14 pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-5">
 
           <p className="text-gray-500 text-center md:text-left">
@@ -176,7 +168,7 @@ const Footer = () => {
       </div>
 
     </footer>
-  );
-};
+  )
+}
 
 export default Footer;

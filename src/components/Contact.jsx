@@ -1,24 +1,18 @@
-import { useState } from "react";
-import { motion } from "framer-motion";
-import {
-  FaEnvelope,
-  FaLocationDot,
-  FaInstagram,
-  FaLinkedinIn,
-  FaPaperPlane,
-  FaPhone,
-} from "react-icons/fa6";
+import { useState } from "react"
+import { motion } from "framer-motion"
+import {FaEnvelope, FaLocationDot, FaInstagram, FaLinkedinIn, FaPaperPlane, FaPhone,} from "react-icons/fa6"
+
 const Contact = () => {
 
-  const [formData, setFormData] = useState({
+const [formData, setFormData] = useState({
     name: "",
     email: "",
     phone: "",
     service: "",
     message: "",
-  });
+})
 
-  const services = [
+const services = [
     "Managed IT Services",
     "Cloud Services",
     "Cybersecurity Services",
@@ -27,14 +21,14 @@ const Contact = () => {
     "IT Consulting Services",
     "AI Software Solutions",
     "Website Development",
-  ];
+]
 
   const handleChange = (e) => {
     setFormData({
       ...formData,
       [e.target.name]: e.target.value,
-    });
-  };
+    })
+  }
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -49,142 +43,78 @@ const Contact = () => {
       phone: "",
       service: "",
       message: "",
-    });
-  };
+    })
+  }
 
   return (
     <motion.section
-      id="contact"
-      className="bg-black py-24 overflow-hidden"
       initial={{ opacity: 0, y: 40 }}
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.7 }}
       viewport={{ once: false, amount: 0.2 }}
+
+      id="contact"
+      className="bg-black py-24 overflow-hidden"
     >
 
       <div className="max-w-7xl mx-auto px-6">
-
         <div className="grid lg:grid-cols-2 gap-14 items-center">
 
-          {/* LEFT SIDE */}
-
           <div>
-
             <span className="inline-flex items-center gap-2 px-5 py-2 rounded-full border border-blue-500/20 bg-blue-500/10 text-blue-400 text-xs uppercase tracking-[3px]">
               ● Signal Stable
             </span>
 
-            <h2 className="mt-8 text-5xl sm:text-6xl lg:text-7xl font-bold leading-none text-white">
-
-              Initiate
-
-              <span className="block text-blue-500 italic font-light">
-                Contact.
-              </span>
-
+            <h2 className="mt-8 text-5xl sm:text-6xl lg:text-7xl font-bold leading-none text-white">Initiate
+              <span className="block text-blue-500 italic font-light">Contact.</span>
             </h2>
 
             <div className="mt-12 bg-[#111827] border border-gray-800 rounded-3xl p-8">
-
-              <p className="text-gray-400 leading-8">
-                Ready to grow your business with modern technology?
-                Reach out today and our team will get back to you
-                as soon as possible.
+              <p className="text-gray-400 leading-8">Ready to grow your business with modern technology? Reach out today and our team will get back to you as soon as possible.
               </p>
 
-              {/* Email */}
-
               <div className="flex items-center gap-5 mt-10">
-
                 <div className="w-14 h-14 rounded-xl border border-gray-700 flex items-center justify-center text-blue-500 text-xl">
                   <FaEnvelope />
                 </div>
 
                 <div>
+                  <p className="text-gray-400 text-sm">Email</p>
 
-                  <p className="text-gray-400 text-sm">
-                    Email
-                  </p>
-
-                  <a
-                    href="mailto:info@gravitick.com"
-                    className="text-white text-xl font-semibold hover:text-blue-400 transition"
-                  >
+                  <a href="mailto:info@gravitick.com" className="text-white text-xl font-semibold hover:text-blue-400 transition">
                     info@gravitick.com
                   </a>
-
                 </div>
-
               </div>
 
-              {/* Phone */}
-
               <div className="flex items-center gap-5 mt-8">
-
-                <div className="w-14 h-14 rounded-xl border border-gray-700 flex items-center justify-center text-blue-500 text-xl">
-                  <FaPhone />
-                </div>
-
+                <div className="w-14 h-14 rounded-xl border border-gray-700 flex items-center justify-center text-blue-500 text-xl"><FaPhone /></div>
                 <div>
-
-                  <p className="text-gray-400 text-sm">
-                    Phone
-                  </p>
-
-                  <a
-                    href="tel:+919241090269"
-                    className="block text-white text-xl font-semibold hover:text-blue-400 transition"
-                  >
+                  <p className="text-gray-400 text-sm"> Phone </p>
+                  <a href="tel:+919241090269" className="block text-white text-xl font-semibold hover:text-blue-400 transition">
                     +91 92410 90269
                   </a>
 
-                  <a
-                    href="tel:+919472330531"
-                    className="block text-white text-xl font-semibold hover:text-blue-400 transition"
-                  >
+                  <a href="tel:+919472330531" className="block text-white text-xl font-semibold hover:text-blue-400 transition">
                     +91 94723 30531
                   </a>
-
-                </div>
-
+                </div>  
               </div>
-
-              {/* Address */}
 
               <div className="flex items-center gap-5 mt-8">
-
-                <div className="w-14 h-14 rounded-xl border border-gray-700 flex items-center justify-center text-blue-500 text-xl">
-                  <FaLocationDot />
-                </div>
+                <div className="w-14 h-14 rounded-xl border border-gray-700 flex items-center justify-center text-blue-500 text-xl"><FaLocationDot /></div>
 
                 <div>
-
-                  <p className="text-gray-400 text-sm">
-                    Location
-                  </p>
-
-                  <h3 className="text-white text-xl font-semibold">
-                    Boring Road, Patna, Bihar
-                  </h3>
-
+                  <p className="text-gray-400 text-sm"> Location </p>
+                  <h3 className="text-white text-xl font-semibold">Boring Road, Patna, Bihar</h3>
                 </div>
-
               </div>
 
-              {/* Social */}
-
               <div className="flex gap-4 mt-10">
-
-                <a
-                  href="https://www.instagram.com/gravitick?igsh=MW90ZXpoMGQ1ZmVscQ%3D%3D" target="_blank" className="w-14 h-14 rounded-xl border border-gray-700 flex items-center justify-center text-gray-400 hover:bg-blue-600 hover:text-white hover:border-blue-600 transition"
-                >
-                  <FaInstagram />
+                <a href="https://www.instagram.com/gravitick?igsh=MW90ZXpoMGQ1ZmVscQ%3D%3D" target="_blank" className="w-14 h-14 rounded-xl border border-gray-700 flex items-center justify-center text-gray-400 hover:bg-blue-600 hover:text-white hover:border-blue-600 transition"><FaInstagram />
                 </a>
 
-                <a target="_blank"
-                  href="https://www.linkedin.com/company/gravitick/"
-                  className="w-14 h-14 rounded-xl border border-gray-700 flex items-center justify-center text-gray-400 hover:bg-blue-600 hover:text-white hover:border-blue-600 transition"
-                >
+                <a target="_blank" href="https://www.linkedin.com/company/gravitick/"className="w-14 h-14 rounded-xl border border-gray-700 flex items-center justify-center text-gray-400 hover:bg-blue-600 hover:text-white hover:border-blue-600 transition">
                   <FaLinkedinIn />
                 </a>
 
@@ -193,8 +123,6 @@ const Contact = () => {
             </div>
 
           </div>
-
-          {/* RIGHT SIDE */}
 
           <div className="bg-[#111827] border border-gray-800 rounded-3xl p-8 lg:p-10">
 
@@ -214,13 +142,10 @@ const Contact = () => {
               Fill in your details and we'll contact you shortly.
             </p>
 
-            {/* FORM START */}
-
             <form
               onSubmit={handleSubmit}
               className="mt-10 space-y-6"
             >
-                              {/* Name & Email */}
 
               <div className="grid sm:grid-cols-2 gap-6">
 
@@ -229,12 +154,8 @@ const Contact = () => {
                     Full Name
                   </label>
 
-                  <input
-                    type="text"
-                    name="name"
-                    required
-                    value={formData.name}
-                    onChange={handleChange}
+                  <input type="text" name="name" required value={formData.name} 
+                  onChange={handleChange}
                     placeholder="Enter your name"
                     className="w-full bg-black border border-gray-700 rounded-xl px-5 py-4 text-white outline-none focus:border-blue-500 transition"
                   />
@@ -245,20 +166,13 @@ const Contact = () => {
                     Email Address
                   </label>
 
-                  <input
-                    type="email"
-                    name="email"
-                    required
-                    value={formData.email}
-                    onChange={handleChange}
+                  <input type="email" name="email" required value={formData.email} onChange={handleChange}
                     placeholder="Enter your email"
                     className="w-full bg-black border border-gray-700 rounded-xl px-5 py-4 text-white outline-none focus:border-blue-500 transition"
                   />
                 </div>
 
               </div>
-
-              {/* Phone & Service */}
 
               <div className="grid sm:grid-cols-2 gap-6">
 
@@ -308,8 +222,6 @@ const Contact = () => {
 
               </div>
 
-              {/* Message */}
-
               <div>
 
                 <label className="block mb-2 text-sm uppercase tracking-widest text-gray-400">
@@ -328,8 +240,6 @@ const Contact = () => {
 
               </div>
 
-              {/* Button */}
-
               <button
                 type="submit"
                 className="w-full flex items-center justify-center gap-3 bg-blue-600 hover:bg-blue-500 cursor-pointer text-white font-semibold uppercase tracking-[3px] py-4 rounded-xl transition duration-300"
@@ -347,7 +257,7 @@ const Contact = () => {
       </div>
 
     </motion.section>
-  );
-};
+  )
+}
 
 export default Contact;
