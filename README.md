@@ -26,8 +26,3 @@ https://github.com/mrraju854/gravitick-redesign
 - Mobile Friendly
 - Clean Code Structure
 
-## Run Locally
-
-```bash
-npm install
-npm run dev
